@@ -83,6 +83,31 @@ def get_earnings_dates_formatted(ticker_obj):
         pass
     return last_e, next_e
 
+def stockbee_4pct(hist, lookback=5):
+    """Scan Stockbee 4% Daily Gainer (Pradeep Bonde).
+    Condizioni sulla seduta chiusa: chiusura >= +4% sul giorno prima,
+    volume > volume del giorno prima, volume >= 100.000.
+    Restituisce il segnale più recente nelle ultime `lookback` sedute."""
+    try:
+        c = hist['Close']
+        v = hist['Volume']
+        pct = c.pct_change() * 100
+        hit = (pct >= 4) & (v > v.shift(1)) & (v >= 100_000)
+        recent = hit.iloc[-lookback:]
+        if not recent.any():
+            return {"sb4": "", "sb4_ago": None, "sb4_date": "", "sb4_pct": None}
+        last_idx = recent[recent].index[-1]
+        sessions_ago = len(hist) - 1 - hist.index.get_loc(last_idx)
+        return {
+            # sessions_ago = sedute dall'ultima chiusura disponibile (0 = ultima seduta chiusa)
+            "sb4": "ultima seduta" if sessions_ago == 0 else f"{sessions_ago} sedute fa",
+            "sb4_ago": int(sessions_ago),
+            "sb4_date": last_idx.strftime('%d/%m/%Y'),
+            "sb4_pct": round(float(pct.loc[last_idx]), 2),
+        }
+    except Exception:
+        return {"sb4": "", "sb4_ago": None, "sb4_date": "", "sb4_pct": None}
+
 def main():
     results = []
     history = {}
@@ -142,6 +167,8 @@ def main():
                     "last_earnings_date": last_e,
                     "next_earnings_date": next_e
                 }
+                if asset_cls == "azioni":
+                    item.update(stockbee_4pct(hist))
                 
                 results.append(item)
                 
