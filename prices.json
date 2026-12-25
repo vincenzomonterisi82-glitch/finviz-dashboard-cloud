@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:34:17.123787+00:00",
+  "updated_at": "2026-12-25T20:54:18.259518+00:00",
   "prices": {
     "AAPL": {
       "last_price": 345.53,
@@ -20,6 +20,16 @@
       "today_high": 275.579987,
       "today_low": 273.0,
       "today_close": 273.8287
+    },
+    "GOOGL": {
+      "last_price": 291.73,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-24T21:59:00+00:00",
+      "date": "2026-12-24",
+      "today_open": 289.76,
+      "today_high": 293.519989,
+      "today_low": 289.76,
+      "today_close": 291.73
     },
     "META": {
       "last_price": 736.25,
@@ -254,7 +264,7 @@
     "AUDUSD=X": {
       "last_price": 0.652571,
       "last_price_session": "Regular",
-      "last_price_time": "2026-12-25T15:30:00+00:00",
+      "last_price_time": "2026-12-25T20:30:00+00:00",
       "date": "2026-12-25",
       "today_open": 0.652018,
       "today_high": 0.652571,
@@ -264,7 +274,7 @@
     "USDCAD=X": {
       "last_price": 1.4341,
       "last_price_session": "Regular",
-      "last_price_time": "2026-12-25T15:00:00+00:00",
+      "last_price_time": "2026-12-25T20:00:00+00:00",
       "date": "2026-12-25",
       "today_open": 1.4338,
       "today_high": 1.4348,
