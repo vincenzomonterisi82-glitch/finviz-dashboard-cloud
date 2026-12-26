@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:54:18.259518+00:00",
+  "updated_at": "2026-12-26T00:59:27.535394+00:00",
   "prices": {
     "AAPL": {
       "last_price": 345.53,
@@ -232,24 +232,24 @@
       "today_close": 167.16
     },
     "EURUSD=X": {
-      "last_price": 1.071582,
-      "last_price_session": "Pre-market",
-      "last_price_time": "2026-12-25T07:49:00+00:00",
+      "last_price": 1.070435,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-25T22:29:00+00:00",
       "date": "2026-12-25",
       "today_open": 1.070778,
       "today_high": 1.071582,
       "today_low": 1.069747,
-      "today_close": 1.071582
+      "today_close": 1.070435
     },
     "GBPUSD=X": {
-      "last_price": 1.279165,
-      "last_price_session": "Pre-market",
-      "last_price_time": "2026-12-25T09:51:00+00:00",
+      "last_price": 1.27964,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-25T22:29:00+00:00",
       "date": "2026-12-25",
       "today_open": 1.278969,
       "today_high": 1.27982,
       "today_low": 1.277205,
-      "today_close": 1.279165
+      "today_close": 1.27964
     },
     "USDJPY=X": {
       "last_price": 161.800003,
@@ -263,8 +263,8 @@
     },
     "AUDUSD=X": {
       "last_price": 0.652571,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-25T20:30:00+00:00",
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-25T23:28:00+00:00",
       "date": "2026-12-25",
       "today_open": 0.652018,
       "today_high": 0.652571,
@@ -273,8 +273,8 @@
     },
     "USDCAD=X": {
       "last_price": 1.4341,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-25T20:00:00+00:00",
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-25T23:00:00+00:00",
       "date": "2026-12-25",
       "today_open": 1.4338,
       "today_high": 1.4348,
