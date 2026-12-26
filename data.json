@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T12:56:23.885833Z"
+    "updated_at": "2026-12-26T12:16:04.878030Z"
   },
   "results": [
     {
@@ -525,8 +525,8 @@
       "pe": "N/D",
       "logo_url": "https://assets.finviz.com/images/stocks/EURUSD.png",
       "asset_class": "valute",
-      "price": 1.0716,
-      "change": "+0.39%",
+      "price": 1.0675,
+      "change": "-0.26%",
       "sma20": 1.08,
       "sma50": 1.1,
       "sma100": 1.12,
@@ -545,8 +545,8 @@
       "pe": "N/D",
       "logo_url": "https://assets.finviz.com/images/stocks/GBPUSD.png",
       "asset_class": "valute",
-      "price": 1.2792,
-      "change": "+0.32%",
+      "price": 1.275,
+      "change": "-0.37%",
       "sma20": 1.29,
       "sma50": 1.31,
       "sma100": 1.33,
@@ -565,11 +565,11 @@
       "pe": "N/D",
       "logo_url": "https://assets.finviz.com/images/stocks/USDJPY.png",
       "asset_class": "valute",
-      "price": 161.8,
-      "change": "-0.01%",
-      "sma20": 161.15,
-      "sma50": 159.57,
-      "sma100": 158.64,
+      "price": 161.809,
+      "change": "+0.12%",
+      "sma20": 161.03,
+      "sma50": 159.49,
+      "sma100": 158.61,
       "sma_status": "ATTIVO",
       "trend_6m": "HIGH",
       "last_earnings_date": "01/01/2025",
