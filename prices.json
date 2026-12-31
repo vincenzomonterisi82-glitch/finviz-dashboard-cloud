@@ -1,235 +1,245 @@
 {
-  "updated_at": "2026-12-31T16:08:27.007349+00:00",
+  "updated_at": "2026-12-31T21:52:45.232798+00:00",
   "prices": {
+    "AMZN": {
+      "last_price": 269.937,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:00+00:00",
+      "date": "2026-12-31",
+      "today_open": 269.5718,
+      "today_high": 271.970001,
+      "today_low": 267.480011,
+      "today_close": 269.937
+    },
     "META": {
-      "last_price": 697.125,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 702.68,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:51:24+00:00",
       "date": "2026-12-31",
       "today_open": 698.4,
       "today_high": 705.0,
-      "today_low": 696.109985,
-      "today_close": 697.125
+      "today_low": 693.250122,
+      "today_close": 702.68
     },
     "TSLA": {
-      "last_price": 384.730011,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 390.5471,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:41+00:00",
       "date": "2026-12-31",
       "today_open": 385.01,
-      "today_high": 391.660004,
-      "today_low": 384.33,
-      "today_close": 384.730011
+      "today_high": 393.185486,
+      "today_low": 383.600006,
+      "today_close": 390.5471
     },
     "NFLX": {
-      "last_price": 61.830002,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 62.1014,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:51:56+00:00",
       "date": "2026-12-31",
       "today_open": 61.82,
-      "today_high": 62.22,
+      "today_high": 62.41,
       "today_low": 61.4701,
-      "today_close": 61.830002
+      "today_close": 62.1014
     },
     "CVX": {
-      "last_price": 214.375,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 215.8801,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:43:12+00:00",
       "date": "2026-12-31",
       "today_open": 216.0,
       "today_high": 217.1449,
       "today_low": 213.259995,
-      "today_close": 214.375
+      "today_close": 215.8801
     },
     "DIS": {
-      "last_price": 132.610001,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 132.8,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:40:42+00:00",
       "date": "2026-12-31",
       "today_open": 134.2,
       "today_high": 134.89,
-      "today_low": 132.414993,
-      "today_close": 132.610001
+      "today_low": 131.919998,
+      "today_close": 132.8
     },
     "PEP": {
-      "last_price": 139.059998,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 139.26,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:31:00+00:00",
       "date": "2026-12-31",
       "today_open": 138.34,
-      "today_high": 139.535004,
+      "today_high": 139.539993,
       "today_low": 138.34,
-      "today_close": 139.059998
+      "today_close": 139.26
     },
     "COST": {
-      "last_price": 1046.775024,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:07:00+00:00",
+      "last_price": 1051.37,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:25:00+00:00",
       "date": "2026-12-31",
       "today_open": 1051.01,
       "today_high": 1056.33,
-      "today_low": 1045.890015,
-      "today_close": 1046.775024
+      "today_low": 1043.079956,
+      "today_close": 1051.37
     },
     "MCD": {
-      "last_price": 286.825012,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 288.5,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:08:00+00:00",
       "date": "2026-12-31",
       "today_open": 287.6,
-      "today_high": 287.825012,
-      "today_low": 286.399994,
-      "today_close": 286.825012
+      "today_high": 288.600006,
+      "today_low": 286.029999,
+      "today_close": 288.5
     },
     "SPY": {
-      "last_price": 722.849976,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 722.5365,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:09+00:00",
       "date": "2026-12-31",
       "today_open": 726.86,
-      "today_high": 729.150024,
-      "today_low": 722.419983,
-      "today_close": 722.849976
+      "today_high": 730.0455,
+      "today_low": 718.710022,
+      "today_close": 722.5365
     },
     "QQQ": {
-      "last_price": 661.219971,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 662.29,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:41+00:00",
       "date": "2026-12-31",
       "today_open": 667.0,
       "today_high": 669.63,
-      "today_low": 660.700012,
-      "today_close": 661.219971
+      "today_low": 656.969971,
+      "today_close": 662.29
     },
     "IWM": {
-      "last_price": 259.429993,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 259.5,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:14+00:00",
       "date": "2026-12-31",
       "today_open": 261.4,
       "today_high": 262.23999,
-      "today_low": 259.269989,
-      "today_close": 259.429993
+      "today_low": 258.079987,
+      "today_close": 259.5
     },
     "DIA": {
-      "last_price": 494.290009,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 493.54,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:48:22+00:00",
       "date": "2026-12-31",
       "today_open": 496.92,
       "today_high": 497.640015,
-      "today_low": 494.079987,
-      "today_close": 494.290009
+      "today_low": 491.649994,
+      "today_close": 493.54
     },
     "GLD": {
-      "last_price": 326.820007,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 327.4684,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:49:56+00:00",
       "date": "2026-12-31",
       "today_open": 325.72,
       "today_high": 329.070038,
       "today_low": 324.89,
-      "today_close": 326.820007
+      "today_close": 327.4684
     },
     "SLV": {
-      "last_price": 38.18,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 38.13,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:39+00:00",
       "date": "2026-12-31",
       "today_open": 38.0,
       "today_high": 38.974998,
       "today_low": 37.71,
-      "today_close": 38.18
+      "today_close": 38.13
     },
     "TLT": {
-      "last_price": 78.205002,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 77.8816,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:00+00:00",
       "date": "2026-12-31",
       "today_open": 78.41,
       "today_high": 78.65,
-      "today_low": 78.120003,
-      "today_close": 78.205002
+      "today_low": 77.79,
+      "today_close": 77.8816
     },
     "XLE": {
-      "last_price": 62.77,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 62.8201,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:51:17+00:00",
       "date": "2026-12-31",
       "today_open": 63.2,
       "today_high": 63.79,
-      "today_low": 62.760101,
-      "today_close": 62.77
+      "today_low": 62.490002,
+      "today_close": 62.8201
     },
     "XLF": {
-      "last_price": 54.969299,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 54.9,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:50:17+00:00",
       "date": "2026-12-31",
       "today_open": 55.32,
       "today_high": 55.395,
-      "today_low": 54.945,
-      "today_close": 54.969299
+      "today_low": 54.700001,
+      "today_close": 54.9
     },
     "XLK": {
-      "last_price": 163.044998,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 162.9145,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:47:03+00:00",
       "date": "2026-12-31",
       "today_open": 164.56,
       "today_high": 165.274994,
-      "today_low": 162.910004,
-      "today_close": 163.044998
+      "today_low": 161.720001,
+      "today_close": 162.9145
     },
     "EURUSD=X": {
-      "last_price": 1.057306,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:07:00+00:00",
+      "last_price": 1.054407,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:00+00:00",
       "date": "2026-12-31",
       "today_open": 1.059996,
       "today_high": 1.061233,
-      "today_low": 1.056189,
-      "today_close": 1.057306
+      "today_low": 1.053963,
+      "today_close": 1.054407
     },
     "GBPUSD=X": {
-      "last_price": 1.269857,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:07:00+00:00",
+      "last_price": 1.266769,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:00+00:00",
       "date": "2026-12-31",
       "today_open": 1.270002,
       "today_high": 1.272734,
       "today_low": 1.266288,
-      "today_close": 1.269857
+      "today_close": 1.266769
     },
     "USDJPY=X": {
-      "last_price": 162.779007,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 162.951996,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:00+00:00",
       "date": "2026-12-31",
       "today_open": 162.425003,
-      "today_high": 162.832001,
+      "today_high": 162.988998,
       "today_low": 162.210999,
-      "today_close": 162.779007
+      "today_close": 162.951996
     },
     "AUDUSD=X": {
-      "last_price": 0.649773,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:07:00+00:00",
+      "last_price": 0.647417,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:51:00+00:00",
       "date": "2026-12-31",
       "today_open": 0.647333,
       "today_high": 0.649942,
       "today_low": 0.647207,
-      "today_close": 0.649773
+      "today_close": 0.647417
     },
     "USDCAD=X": {
-      "last_price": 1.44236,
-      "last_price_session": "Regular",
-      "last_price_time": "2026-12-31T16:08:00+00:00",
+      "last_price": 1.44623,
+      "last_price_session": "After-hours",
+      "last_price_time": "2026-12-31T21:52:00+00:00",
       "date": "2026-12-31",
       "today_open": 1.44263,
-      "today_high": 1.4445,
+      "today_high": 1.44687,
       "today_low": 1.4402,
-      "today_close": 1.44236
+      "today_close": 1.44623
     }
   }
 }
